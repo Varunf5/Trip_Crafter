@@ -1,0 +1,33 @@
+name: trip_crafter
+description: A complete Flutter app for planning trips with travel options, itineraries, and places to visit.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.0
+  riverpod_annotation: ^2.1.0
+  intl: ^0.18.0
+  cached_network_image: ^3.3.0
+  smooth_page_indicator: ^1.1.0
+  google_fonts: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  riverpod_generator: ^2.2.0
+  build_runner: ^2.4.0
+  # Removed `custom_lint` due to version resolution issues in this environment.
+  # You can add a compatible version later if desired.
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
